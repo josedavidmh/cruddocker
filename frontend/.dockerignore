@@ -1,0 +1,6 @@
+__pycache__
+.git
+.env
+.gitignore
+ven
+node_modules
